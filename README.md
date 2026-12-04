@@ -4,7 +4,7 @@
 
 I take AI from research to production: RAG and MCP agents for enterprises, computer vision and Thai speech, delivered as services people actually use. I write about what I learn on Medium and my Thai tech page, and teach it in hands-on workshops.
 
-[Website](https://kontawat.dev) · [LinkedIn](https://www.linkedin.com/in/kontawat-wisetpaitoon/) · [Medium](https://medium.com/@kontawat.wis) · [Cringe Code - ครินจ์โค้ด (Facebook)](https://www.facebook.com/profile.php?id=61584816479912)
+[Website](https://kontawat.com) · [LinkedIn](https://www.linkedin.com/in/kontawat-wisetpaitoon/) · [Medium](https://medium.com/@kontawat.wis) · [Cringe Code - ครินจ์โค้ด (Facebook)](https://www.facebook.com/profile.php?id=61584816479912)
 
 ## What I work on
 
@@ -37,4 +37,4 @@ I take AI from research to production: RAG and MCP agents for enterprises, compu
 - **Web & mobile:** Next.js, Astro, TypeScript, JavaScript, Angular.js, Flutter, Kotlin, Dart
 - **Cloud & DevOps:** AWS (EC2, S3, IAM), GCP, Docker, Kubernetes, Grafana, Nginx, Git / GitHub
 
-For workshops, talks or an AI project, see [kontawat.dev](https://kontawat.dev) or message the Facebook page.
+For workshops, talks or an AI project, see [kontawat.com](https://kontawat.com) or message the Facebook page.
