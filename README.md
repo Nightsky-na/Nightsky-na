@@ -1,99 +1,40 @@
-## Hi , I'm Kontawat ⭐
-#### You may know me as Meng.
+# Kontawat Wisetpaitoon (Meng)
 
-### 🌱 I'm currently student at ICT faculty. ヾ(≧▽≦*)o
+**AI Engineer: RAG, LLM, MCP & Edge AI · Researcher · Educator** · Bangkok, Thailand
 
-### 🍃 I’m currently learning ...
+I take AI from research to production: RAG and MCP agents for enterprises, computer vision and Thai speech, delivered as services people actually use. I write about what I learn on Medium and my Thai tech page, and teach it in hands-on workshops.
 
-## For Data Science
-- [x] Python (Beginning)
-- [x] Python (OOP)
-- [x] Numpy
-- [x] Pandas
+[Website](https://kontawat.dev) · [LinkedIn](https://www.linkedin.com/in/kontawat-wisetpaitoon/) · [Medium](https://medium.com/@kontawat.wis) · [Cringe Code - ครินจ์โค้ด (Facebook)](https://www.facebook.com/profile.php?id=61584816479912)
 
-## For MLOps 
-- [x] Go (Basic)
-- [x] Docker (Basic)
-- [x] DevOps Principles (Basic)
-- [x] FastAPI
-- [x] Pytorch
-- [x] Tensorflow
-... coming soon~~~ 
+## What I work on
 
-## For ML Engineer 🤖
-- Now LLM Learner
-- [ ] Fine tune LLM 
-- [x] Create chatbot
-- [ ] Learn text to image
-- [ ] Edge computing
-- [ ] Federated Learning
+- **AI services:** RAG chatbots and document search, AI agents connected to your tools with MCP, and deploying and evaluating them in production.
+- **Workshops & talks:** hands-on sessions for companies and universities on AI agents, MCP & A2A, and practical RAG.
+- **Research:** computer vision for livestock monitoring and Thai text-to-speech, currently finishing an M.Sc. in Computer Science at Mahidol University.
 
-## For Game Developer 👾
-- [ ] Learn Unity
-- [ ] Game Design
-- [ ] Character design
-- [ ] 3D Model
-- [ ] Story telling 
+## Highlights
 
-## For Web Developer
-- [x] HTML (Beginning) 
-- [x] CSS (Beginning)
-- [x] Tailwind (CSS framwork)
-- [x] SQL (Beginning) 
-- [x] JavaScript
-- [x] FastAPI
-- [ ] AJAX [this links](https://www.youtube.com/watch?v=82hnvUYY6QA)
-- [x] Node js [this links](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gcy9lrvMJ75z9maRw4byYp)
-- [x] Express 
-- [x] MongoDB [this links](https://www.youtube.com/playlist?list=PL4cUxeGkcC9jpvoYriLI0bY8DOgWZfi6u)
-- [x] Queue management using RabbitMQ
-- [x] Authentication [this links](https://www.youtube.com/watch?v=6FOq4cUdH8k)
-- [ ] React js 
-- [ ] Vue js
+- 🏆 **1st place, Sea x OpenAI Regional Codex Hackathon Thailand 2026** (Nov 2026): out of 40 teams, building a working product in one day.
+- 📄 **Publications**
+  - *Detection and Temporal Tracking of Pigs in Farming Environments Using a Camera System*, IEEE CCAI 2026, Nanjing (oral, first author)
+  - *Sow Posture Detection for Determining Piglet Crushing Through a Camera System*, PeerJ Computer Science 2025 (Q1), [doi:10.7717/peerj-cs.3400](https://doi.org/10.7717/peerj-cs.3400)
+  - *End-to-End Thai Text-to-Speech with Linguistic Unit*, ACM ICMR 2024, Phuket (first author), [ACM DL](https://dl.acm.org/doi/10.1145/3652583.3658029)
+- 🎤 **Talks**
+  - *AI Agent, MCP, A2A: when AI no longer works alone*, CSTU Spark Camp, Thammasat University (Jun 2026)
+  - *Software Development Factory: from solo developer to AI-augmented engineering team*, Alibaba Cloud × AGICAFET Hackathon (Apr 2026)
 
-<!-- ![Nightsky-na's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nightsky-na&theme=dark&show_icons=true)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=Nightsky-na&repo=Nightsky-na.github.io&theme=dark&show_icons=true)](https://github.com/Nightsky-na/Nightsky-na.github.io)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nightsky-na&layout=compact&theme=dark&show_icons=true)](https://github.com/Nightsky-na/github-readme-stats) -->
-## GitHub Stats
-<a href="https://github.com/Nightsky-na/github-readme-stats">
- <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nightsky-na&theme=dark&show_icons=true" />
-</a>
-<a href="https://github-readme-stats.vercel.app/api?username=Nightsky-na&theme=dark&show_icons=true">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Nightsky-na&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="Nightsky-na's GitHub Stats" />
-</a>
+## Featured repositories
 
-## Leedcode:
-![Leetcode Stats](https://leetcard.jacoblin.cool/user3631q?theme=nord)
-<!-- 
-<a href="https://github.com/Nightsky-na/Nightsky-na.github.io">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Nightsky-na&repo=Nightsky-na.github.io&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" />
-</a> -->
-<!-- <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=github-readme-stats" />
-</a> -->
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats) -->
-<!-- <a href="https://github.com/Nightsky-na/Nightsky-na.github.io">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Nightsky-na&repo=Nightsky-na.github.io&theme=dark&show_icons=true&line_height=27" />
-</a>
+| Repository | What it is |
+| --- | --- |
+| [workshop-TU-agent-mcp-a2a](https://github.com/Nightsky-na/workshop-TU-agent-mcp-a2a) | Thai-language workshop material for building AI agents with Google ADK, MCP and A2A (Python). |
+| [sneaker_detection](https://github.com/Nightsky-na/sneaker_detection) | Course project: sneaker detection with a React front end and a FastAPI back end. |
 
-<a href="https://github.com/MartinHeinz/MartinHeinz">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MartinHeinz&hide=java,html,tex&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21&langs_count=3" />
-</a> -->
+## Tech stack
 
+- **ML / AI:** PyTorch, TensorFlow, HuggingFace, vLLM, ONNX, TensorRT, Scikit-Learn, FastAI, LangChain, MCP
+- **Backend & data:** FastAPI, Flask, Express.js, Go, C# (.NET), PostgreSQL + pgvector, Neo4j, MongoDB, MySQL, Elasticsearch, Kafka
+- **Web & mobile:** Next.js, Astro, TypeScript, JavaScript, Angular.js, Flutter, Kotlin, Dart
+- **Cloud & DevOps:** AWS (EC2, S3, IAM), GCP, Docker, Kubernetes, Grafana, Nginx, Git / GitHub
 
-
-
-<!--
-**Nightsky-na/Nightsky-na** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+For workshops, talks or an AI project, see [kontawat.dev](https://kontawat.dev) or message the Facebook page.
